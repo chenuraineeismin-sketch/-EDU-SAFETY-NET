@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="th"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"primary-container":"#0e4d6e","on-secondary-container":"#c0d8e8","on-tertiary-fixed-variant":"#4d2a73","surface-bright":"#1a2438","surface-variant":"#1a2438","tertiary-fixed-dim":"#c8a0f0","on-secondary-fixed-variant":"#2a4a5e","on-tertiary":"#1a002e","tertiary-fixed":"#e8d0ff","tertiary":"#c8a0f0","error-container":"#3d1414","on-tertiary-fixed":"#1a002e","inverse-on-surface":"#0a0e1a","on-error":"#1a0000","on-secondary-fixed":"#0d1f2b","primary-fixed-dim":"#7dd3fc","tertiary-container":"#3d2060","on-surface-variant":"#a0b4c4","surface-tint":"#7dd3fc","inverse-primary":"#0a4c6e","on-primary-container":"#c8eaff","on-secondary":"#001f2e","surface-container-highest":"#202c42","surface-container-high":"#1a2438","surface-container":"#141c2e","primary-fixed":"#c8eaff","on-primary":"#001f2e","inverse-surface":"#e0e8f0","surface-dim":"#0f1524","error":"#ff6b6b","surface-container-low":"#111828","on-background":"#e0e8f0","secondary-fixed":"#c0d8e8","surface-container-lowest":"#0a0e1a","on-primary-fixed-variant":"#004d73","outline-variant":"#2a3a48","on-error-container":"#ffb3b3","on-tertiary-container":"#e8d0ff","secondary":"#88b4cc","on-surface":"#e0e8f0","outline":"#4a6070","background":"#0a0e1a","primary":"#7dd3fc","secondary-container":"#1a3a4e","on-primary-fixed":"#001f2e","secondary-fixed-dim":"#88b4cc","surface":"#0f1524"},borderRadius:{DEFAULT:"0.5rem",lg:"1rem",xl:"1.5rem",full:"9999px"},spacing:{},fontFamily:{headline:["Inter"],display:["Inter"],body:["Inter"],label:["Inter"]},fontSize:{}}}}</script></head><body class="bg-background font-body text-on-surface antialiased min-h-screen"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-low/80 backdrop-blur-xl z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.25)]"><div class="flex flex-col"><div class="h-16 flex items-center gap-3 px-6"><img alt="EduCare Safety Net Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDgYAJqrtEe6XmuJ8pmaBc0P-sD3XJosl1FzSGbDdinZUj5Md0k96ABqkoVAUs7im1kEeY-uCjQS5_OV7czKLgWNB0YdIb_D82_gmNCtUeYwHaZnG1CpBzrgA15O0eCUu0P8qwjPZHsvzrazhCZ9lI3k6qW9xX4yy-jfVwclywKCmcoG_4Yv9Ld5pauq4ZCbj1amZFRFVWfss2XBpUhR3_5iDJ9n5V1OvX1F-sDrb_U"/><div class="flex flex-col"><span class="text-xs font-bold tracking-wider text-primary uppercase">EduCare Safety Net</span><span class="text-[11px] text-on-surface-variant leading-tight">ระบบดูแลช่วยเหลือนักเรียน</span></div></div><div class="px-4 py-4"><div class="text-[10px] font-semibold tracking-wider text-on-surface-variant/70 uppercase px-3 mb-2">เมนูหลัก (Core Modules)</div><nav class="flex flex-col gap-1.5" data-active-classes="bg-primary-container text-on-primary-container font-semibold shadow-[0_0_15px_rgba(125,211,252,0.15)]"><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-150" data-path="dashboard" href="#"><span class="material-symbols-outlined text-lg">dashboard</span><span>ภาพรวม &amp; ประเมินความเสี่ยง</span></a><a aria-current="page" class="flex items-center justify-between px-3 py-2.5 rounded-lg transition-all duration-150 bg-primary-container text-on-primary-container font-semibold shadow-[0_0_15px_rgba(125,211,252,0.15)]" data-path="alerts" href="#"><div class="flex items-center gap-3"><span class="material-symbols-outlined text-lg">warning</span><span>แจ้งเตือนเหตุและเฝ้าระวัง</span></div><span class="bg-error-container text-error text-[11px] px-2 py-0.5 rounded-full font-medium">12 ใหม่</span></a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-150" data-path="interventions" href="#"><span class="material-symbols-outlined text-lg">assignment_turned_in</span><span>ติดตามแผนการช่วยเหลือ</span></a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-150" data-path="analytics" href="#"><span class="material-symbols-outlined text-lg">analytics</span><span>รายงานสถิติ &amp; การมาเรียน</span></a><a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-150" data-path="settings" href="#"><span class="material-symbols-outlined text-lg">tune</span><span>ตั้งค่าเกณฑ์ความเสี่ยง</span></a></nav></div></div><div class="p-4 flex flex-col gap-3"><div class="bg-surface-container/90 rounded-xl p-3 backdrop-blur-md shadow-[0_0_20px_rgba(125,211,252,0.05)]"><div class="flex items-center gap-2 mb-1.5"><span class="material-symbols-outlined text-tertiary text-base">support_agent</span><span class="text-xs font-semibold text-on-surface">สายด่วนช่วยเหลือฉุกเฉิน</span></div><p class="text-[11px] text-on-surface-variant mb-2">ศูนย์ช่วยเหลือวิกฤตสุขภาพจิตและคุ้มครองเด็ก 24 ชม.</p><div class="flex items-center justify-between bg-surface-container-high/60 px-2.5 py-1.5 rounded-lg"><span class="text-xs font-bold text-primary">โทร. 1323 / 1300</span><span class="text-[10px] text-tertiary uppercase font-mono">SOS Active</span></div></div><div class="flex items-center gap-2 px-2 text-[11px] text-on-surface-variant/60"><span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span><span>เครือข่ายปลอดภัยเชื่อมต่อปกติ</span></div></div></aside><div class="pl-72"><header class="fixed top-0 left-72 right-0 h-16 bg-surface/75 backdrop-blur-xl z-40 flex items-center justify-between px-8 shadow-[0_1px_8px_rgba(0,0,0,0.15)]"><div class="flex items-center gap-6"><div class="flex items-center gap-3"><img alt="EduCare Safety Net Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDgYAJqrtEe6XmuJ8pmaBc0P-sD3XJosl1FzSGbDdinZUj5Md0k96ABqkoVAUs7im1kEeY-uCjQS5_OV7czKLgWNB0YdIb_D82_gmNCtUeYwHaZnG1CpBzrgA15O0eCUu0P8qwjPZHsvzrazhCZ9lI3k6qW9xX4yy-jfVwclywKCmcoG_4Yv9Ld5pauq4ZCbj1amZFRFVWfss2XBpUhR3_5iDJ9n5V1OvX1F-sDrb_U"/><div class="text-sm font-semibold tracking-tight text-on-surface hidden md:block">EduCare Safety Net <span class="text-on-surface-variant font-normal">| ระบบดูแลช่วยเหลือนักเรียน</span></div></div><div class="relative hidden lg:block w-72"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-sm">search</span><input class="w-full bg-surface-container-low/80 text-on-surface placeholder:text-on-surface-variant/60 text-xs rounded-lg pl-9 pr-4 py-2 focus:outline-none focus:ring-1 focus:ring-primary/40 transition-all" placeholder="ค้นหาชื่อ, รหัสนักเรียน หรือชั้นเรียน..." type="text"/></div></div><div class="flex items-center gap-4"><button class="relative p-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all" type="button"><span class="material-symbols-outlined text-xl">notifications</span><span class="absolute top-1.5 right-1.5 w-2.5 h-2.5 bg-amber-400 rounded-full shadow-[0_0_8px_#f59e0b]"></span></button><div class="h-6 w-px bg-surface-container-high"></div><div class="flex items-center gap-3"><div class="flex flex-col text-right hidden sm:block"><span class="text-xs font-semibold text-on-surface leading-snug">ครูพิมพ์ชนก สุขสวัสดิ์</span><span class="text-[11px] text-on-surface-variant">ครูแนะแนวประจำโรงเรียน</span></div><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-primary/30 shadow-[0_0_10px_rgba(125,211,252,0.15)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPKl-u6CSA1u8AdIglG_s1QOo8klvzctqytfZX5vCdLzpvENiFqmexhusN0CeUKWXBuHz_Pt8ASZhrCx22gkSt6y3F15rSQNGYjK-Sq9qmLghJcXooVc1LT-YLIDlIHR2w_DnsF8EstGFVuDooO_TINAutcFo9hrQ-NGaU5F0ewW_lOKzEMGHZIxDQaslhdlUiQs1ACEC5ijNu_hkZuTa9L7_zdsMEU0ZajjRuYDU"/></div></div></header><main class="w-full pt-16 bg-background px-8 pb-12"><div class="flex flex-col w-full">
+<!-- Subtle Ambient Glow Orbs behind layout -->
+<div class="relative w-full overflow-hidden">
+<div class="absolute -top-24 -left-20 w-96 h-96 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute top-48 right-10 w-80 h-80 bg-error/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="absolute bottom-10 left-1/3 w-96 h-96 bg-tertiary/5 rounded-full blur-3xl pointer-events-none"></div>
+<!-- Header & Live System Status -->
+<div class="relative z-10 pt-4 pb-6">
+<div class="flex flex-col xl:flex-row xl:items-end justify-between gap-4">
+<div>
+<div class="flex items-center gap-2 mb-2">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-error-container text-error text-[11px] font-semibold tracking-wide uppercase shadow-[0_0_12px_rgba(255,107,107,0.3)]">
+<span class="w-1.5 h-1.5 rounded-full bg-error animate-ping"></span>
+              Live Crisis Stream
+            </span>
+<span class="text-xs text-on-surface-variant font-mono">ระบบเฝ้าระวังอัตโนมัติ V.4.2</span>
+</div>
+<h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-on-surface flex items-center gap-3">
+<span>ฟีดสัญญาณเตือนภัยล่วงหน้า</span>
+<span class="text-primary font-normal text-lg sm:text-xl font-mono hidden sm:inline">(Early Warning Alerts)</span>
+</h1>
+<p class="text-sm text-on-surface-variant mt-1">
+            ตรวจจับสัญญาณความเสี่ยง หลุดจากระบบการศึกษา พฤติกรรมถดถอย และวิกฤตสุขภาพจิตรายบุคคลแบบเรียลไทม์
+          </p>
+</div>
+<!-- Sync Indicator pill -->
+<div class="flex items-center gap-3 bg-surface-container-high/60 backdrop-blur-xl px-4 py-2.5 rounded-xl border border-primary/15 shadow-[0_0_20px_rgba(125,211,252,0.06)] self-start xl:self-auto">
+<div class="relative flex items-center justify-center w-3 h-3">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</div>
+<div class="flex flex-col">
+<span class="text-[11px] font-medium text-primary leading-tight">กำลังรับสัญญาณอัตโนมัติ</span>
+<span class="text-[10px] text-on-surface-variant">สแกนนิ้วเข้า-ออก • ระบบบันทึกรายคาบ • SDQ AI Scanner</span>
+</div>
+<div class="h-6 w-px bg-outline-variant/40 ml-1"></div>
+<span class="text-[11px] font-mono text-on-surface-variant/80">14:48:22 น.</span>
+</div>
+</div>
+<!-- Summary Stat Chips -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-6">
+<div class="bg-surface-container/70 backdrop-blur-xl p-4 rounded-xl relative overflow-hidden group hover:bg-surface-container-high/80 transition-all duration-200">
+<div class="absolute -right-4 -bottom-4 text-primary/5 select-none pointer-events-none">
+<span class="material-symbols-outlined text-8xl">radar</span>
+</div>
+<div class="text-[11px] font-semibold uppercase tracking-wider text-on-surface-variant mb-1">การแจ้งเตือนวันนี้</div>
+<div class="flex items-baseline gap-2">
+<span class="text-3xl font-bold tracking-tight text-on-surface">14</span>
+<span class="text-xs text-primary font-medium">+4 จากรอบเช้า</span>
+</div>
+<div class="text-[11px] text-on-surface-variant/80 mt-1">ทั้งหมดที่รอการตรวจสอบ</div>
+</div>
+<div class="bg-error-container/40 backdrop-blur-xl p-4 rounded-xl relative overflow-hidden group border border-error/20 hover:bg-error-container/60 transition-all duration-200 shadow-[0_0_25px_rgba(255,107,107,0.1)]">
+<div class="text-[11px] font-semibold uppercase tracking-wider text-error mb-1 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm">emergency_home</span>
+            ระดับวิกฤต (Critical)
+          </div>
+<div class="flex items-baseline gap-2">
+<span class="text-3xl font-bold tracking-tight text-error">3</span>
+<span class="text-xs text-error font-medium">ต้องตอบสนองทันที</span>
+</div>
+<div class="text-[11px] text-on-surface-variant/90 mt-1">ความเสี่ยงหลุด/ติดต่อไม่ได้ &gt; 3 วัน</div>
+</div>
+<div class="bg-surface-container/70 backdrop-blur-xl p-4 rounded-xl relative overflow-hidden group hover:bg-surface-container-high/80 transition-all duration-200">
+<div class="text-[11px] font-semibold uppercase tracking-wider text-amber-400 mb-1 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm">warning</span>
+            ระดับเฝ้าระวัง (Warning)
+          </div>
+<div class="flex items-baseline gap-2">
+<span class="text-3xl font-bold tracking-tight text-amber-300">7</span>
+<span class="text-xs text-on-surface-variant">เคสสะสมสัปดาห์นี้</span>
+</div>
+<div class="text-[11px] text-on-surface-variant/80 mt-1">คะแนนดิ่ง / ขาดเรียนประปราย</div>
+</div>
+<div class="bg-surface-container/70 backdrop-blur-xl p-4 rounded-xl relative overflow-hidden group hover:bg-surface-container-high/80 transition-all duration-200">
+<div class="text-[11px] font-semibold uppercase tracking-wider text-secondary mb-1 flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm">info</span>
+            ระดับทั่วไป (Watchlist)
+          </div>
+<div class="flex items-baseline gap-2">
+<span class="text-3xl font-bold tracking-tight text-on-surface">4</span>
+<span class="text-xs text-secondary font-medium">ความคืบหน้าปกติ</span>
+</div>
+<div class="text-[11px] text-on-surface-variant/80 mt-1">ติดตามพฤติกรรมในห้องเรียน</div>
+</div>
+</div>
+<!-- Filter Controls Strip -->
+<div class="flex items-center gap-2 overflow-x-auto pt-5 pb-1 no-scrollbar text-xs">
+<button class="px-3.5 py-1.5 rounded-lg font-medium bg-primary text-on-primary whitespace-nowrap shadow-[0_0_15px_rgba(125,211,252,0.35)] transition-all">
+          ทั้งหมด (14)
+        </button>
+<button class="px-3.5 py-1.5 rounded-lg font-medium bg-surface-container-high/70 text-error hover:bg-error-container/50 whitespace-nowrap transition-all border border-error/20 flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+          วิกฤติต้องตอบสนองทันที (3)
+        </button>
+<button class="px-3.5 py-1.5 rounded-lg font-medium bg-surface-container-high/70 text-on-surface-variant hover:text-on-surface hover:bg-surface-container-highest whitespace-nowrap transition-all flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-amber-400">person_off</span>
+          ขาดเรียนผิดปกติ (5)
+        </button>
+<button class="px-3.5 py-1.5 rounded-lg font-medium bg-surface-container-high/70 text-on-surface-variant hover:text-on-surface hover:bg-surface-container-highest whitespace-nowrap transition-all flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-primary">trending_down</span>
+          เกรดเฉลี่ยร่วงวิกฤต (2)
+        </button>
+<button class="px-3.5 py-1.5 rounded-lg font-medium bg-surface-container-high/70 text-on-surface-variant hover:text-on-surface hover:bg-surface-container-highest whitespace-nowrap transition-all flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-tertiary">psychology</span>
+          สัญญาณภาวะอารมณ์/SDQ (4)
+        </button>
+</div>
+</div>
+<!-- Main Grid: 2 Columns (Timeline Feed 8 Cols + Crisis Quick Dock 4 Cols) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mt-2">
+<!-- LEFT: Stream of Timeline Alert Cards (8 Cols) -->
+<div class="lg:col-span-8 flex flex-col gap-4">
+<!-- CARD 1: CRITICAL - ขาดเรียนต่อเนื่อง ปัณณธร -->
+<article class="relative bg-surface-container/70 backdrop-blur-xl rounded-2xl p-5 sm:p-6 transition-all duration-300 hover:bg-surface-container/85 border border-error/30 shadow-[0_0_30px_rgba(255,107,107,0.12)]">
+<!-- Urgency Accent Tab -->
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="relative">
+<img class="w-12 h-12 rounded-xl object-cover ring-2 ring-error/50 shadow-md" data-alt="Close-up portrait photo of a 14-year-old Thai schoolboy looking pensive with a subtle dark cinematic school background, cool tone, realistic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqu4WTaiGVzP1OyJwQkYhRaafkqjesDT9UayaLkhnzukIvXksHXSS-vRSUV0Uo1t59vQmU7EiScsXS3L38Is6-duwTb-4TI5CwsWkRQfBwLinFSkoQUE5OvBFITcfbWkGTV9NMu7qFJPKtM_EpeqA6EDXtMv18f1yMbVCgfGx49Ly70QeZc_Embw3xYyPhdA4YoIAyub2aC_kc_6cU_ONz5psnlBeCvog69gMBwNA"/>
+<span class="absolute -bottom-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-error text-[10px] text-white font-bold">!</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2 flex-wrap">
+<h3 class="text-base font-semibold text-on-surface">ด.ช. ปัณณธร มีสุข</h3>
+<span class="text-xs font-mono px-2 py-0.5 rounded bg-surface-container-highest text-primary font-medium">ม.2/3</span>
+<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-error/20 text-error flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-error animate-pulse"></span>
+                    วิกฤติระดับ 1 (Severe Absenteeism)
+                  </span>
+</div>
+<p class="text-xs text-on-surface-variant mt-0.5">รหัสนักเรียน: 48921 • ครูที่ปรึกษา: ครูสมเกียรติ สว่างวงศ์</p>
+</div>
+</div>
+<!-- Time Indicator -->
+<div class="flex items-center gap-1.5 text-xs text-error font-medium font-mono whitespace-nowrap bg-error-container/30 px-2.5 py-1 rounded-lg">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>15 นาทีที่แล้ว</span>
+</div>
+</div>
+<!-- Alert Reason Details -->
+<div class="mt-4 p-3.5 rounded-xl bg-surface-container-high/60 backdrop-blur-md">
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-error text-lg mt-0.5">warning</span>
+<div class="text-xs leading-relaxed text-on-surface">
+<strong class="text-error font-semibold">ขาดเรียนต่อเนื่องครบ 4 วันทำการโดยไม่ทราบสาเหตุ:</strong> 
+                ระบบสแกนไม่พบลายนิ้วมือตั้งแต่วันจันทร์ที่ผ่านมา ครูที่ปรึกษาพยายามติดต่อผู้ปกครองทางโทรศัพท์ 2 ครั้งไม่สามารถติดต่อได้ มีความเสี่ยงต่อการหลุดออกจากระบบการศึกษาฉับพลัน
+              </div>
+</div>
+</div>
+<!-- Metric & Data Visualization Pill Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mt-3.5">
+<div class="bg-surface-container-lowest/60 p-3 rounded-xl flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-[11px] text-on-surface-variant">อัตราการมาเรียนเดือนนี้</span>
+<span class="text-lg font-bold text-error font-mono">62%</span>
+</div>
+<span class="text-xs font-semibold text-error bg-error-container/40 px-2 py-1 rounded">-28% จากปกติ</span>
+</div>
+<div class="bg-surface-container-lowest/60 p-3 rounded-xl flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-[11px] text-on-surface-variant">บันทึกการติดต่อผู้ปกครอง</span>
+<span class="text-sm font-semibold text-on-surface">ไม่สำเร็จ (2 ครั้ง)</span>
+</div>
+<span class="material-symbols-outlined text-error text-xl">phone_missed</span>
+</div>
+<div class="bg-surface-container-lowest/60 p-3 rounded-xl flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-[11px] text-on-surface-variant">ระดับความเสี่ยงหลุด (AI)</span>
+<span class="text-sm font-bold text-error">สูงมาก (89%)</span>
+</div>
+<span class="material-symbols-outlined text-error text-xl">person_cancel</span>
+</div>
+</div>
+<!-- Action Command Bar -->
+<div class="mt-4 pt-3.5 flex flex-wrap items-center justify-between gap-2.5">
+<div class="flex items-center gap-2 flex-wrap">
+<button class="px-3 py-1.5 rounded-lg bg-error text-white font-medium text-xs flex items-center gap-1.5 hover:bg-error/90 transition-all shadow-[0_0_15px_rgba(255,107,107,0.3)]">
+<span class="material-symbols-outlined text-sm">home_pin</span>
+<span>อนุมัติลงพื้นที่เยี่ยมบ้านด่วน</span>
+</button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-highest text-on-surface hover:bg-surface-container-high transition-all text-xs font-medium flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-primary">call</span>
+<span>โทรสายด่วนครูที่ปรึกษา</span>
+</button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-highest text-on-surface hover:bg-surface-container-high transition-all text-xs font-medium flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-tertiary">supervised_user_circle</span>
+<span>มอบหมายนักสังคมสงเคราะห์</span>
+</button>
+</div>
+<button class="text-xs text-primary hover:text-on-primary-container flex items-center gap-1 font-medium ml-auto">
+<span>ประวัติครบวงจร</span>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+</div>
+</article>
+<!-- CARD 2: WARNING - นภัสสร สุริยา คะแนนตก + SDQ วิกฤติ -->
+<article class="relative bg-surface-container/70 backdrop-blur-xl rounded-2xl p-5 sm:p-6 transition-all duration-300 hover:bg-surface-container/85 border border-amber-400/25 shadow-[0_0_20px_rgba(245,158,11,0.06)]">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="relative">
+<img class="w-12 h-12 rounded-xl object-cover ring-2 ring-amber-400/40 shadow-md" data-alt="Portrait of a 17-year-old Thai female high school student wearing a clean school uniform with dark hair, quiet expression, soft cool cyan cinematic classroom atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAMFU9ZES9mFzYhLRX8RQ96KalNiBsDdvJIZ1QFQDmucQtkGBCOqCr3kp76yXUk1O0aahZLrJUE9rObjxE9vagfMfuYGhJ7RRB33Rrxhm2SfBZ7j3VLbo7LATyIzMfA7Uajp7auxrYrg96nQJA4tuEPPsbgRCRn5aor9SYoCaemWBs_ZIgFCLb26GhYK5c6CHqhTGYji3urs9iGc20P-1CdwF_J1yxUWtyDaXpjdo"/>
+<span class="absolute -bottom-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-amber-400 text-[10px] text-background font-bold">!</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2 flex-wrap">
+<h3 class="text-base font-semibold text-on-surface">น.ส. นภัสสร สุริยา</h3>
+<span class="text-xs font-mono px-2 py-0.5 rounded bg-surface-container-highest text-primary font-medium">ม.5/4</span>
+<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-amber-400/20 text-amber-300 flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">sentiment_dissatisfied</span>
+                    เฝ้าระวัง: ภาวะอารมณ์และผลการเรียน
+                  </span>
+</div>
+<p class="text-xs text-on-surface-variant mt-0.5">รหัสนักเรียน: 43109 • แผนการเรียน: วิทย์-คณิต</p>
+</div>
+</div>
+<div class="flex items-center gap-1.5 text-xs text-amber-300 font-medium font-mono whitespace-nowrap bg-amber-400/10 px-2.5 py-1 rounded-lg">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>1 ชั่วโมงที่แล้ว</span>
+</div>
+</div>
+<!-- Alert Content -->
+<div class="mt-4 p-3.5 rounded-xl bg-surface-container-high/60 backdrop-blur-md">
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-amber-400 text-lg mt-0.5">troubleshoot</span>
+<div class="text-xs leading-relaxed text-on-surface">
+<strong class="text-amber-300 font-semibold">คะแนนสอบกลางภาควิชาฟิสิกส์และคณิตศาสตร์ลดลงฉับพลัน &gt;40%:</strong> 
+                ร่วมกับการทำแบบประเมิน SDQ ล่าสุดพบดัชนีชี้วัดความเครียดด้านอารมณ์ (Emotional Symptoms) สูงเกินเกณฑ์มาตรฐาน นักเรียนส่งสัญลักษณ์ความอ่อนล้าทางอารมณ์และเก็บตัว
+              </div>
+</div>
+</div>
+<!-- Inline Data Visualization Widget -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-3.5">
+<!-- Mini Academic Drop Chart -->
+<div class="bg-surface-container-lowest/60 p-3 rounded-xl flex items-center justify-between">
+<div>
+<span class="text-[11px] text-on-surface-variant block">GPAX คาดการณ์เทอมนี้</span>
+<span class="text-base font-bold text-amber-300 font-mono">1.85</span>
+<span class="text-[10px] text-on-surface-variant ml-1 font-mono">(เดิม 3.42)</span>
+</div>
+<!-- Sparkline SVG (Drop) -->
+<svg class="w-24 h-8 text-amber-400" fill="none" viewbox="0 0 100 30">
+<path d="M5 6 L30 8 L55 12 L75 24 L95 27" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+<circle cx="95" cy="27" fill="#f59e0b" r="3"></circle>
+</svg>
+</div>
+<!-- Mini SDQ Donut / Dial Indicator -->
+<div class="bg-surface-container-lowest/60 p-3 rounded-xl flex items-center justify-between">
+<div>
+<span class="text-[11px] text-on-surface-variant block">ดัชนี SDQ ด้านอารมณ์</span>
+<span class="text-xs font-bold text-tertiary">เกณฑ์: มีปัญหา (Score: 8/10)</span>
+</div>
+<div class="relative w-9 h-9 flex items-center justify-center">
+<svg class="w-9 h-9 transform -rotate-90">
+<circle class="text-surface-container-highest" cx="18" cy="18" fill="none" r="14" stroke="currentColor" stroke-width="3"></circle>
+<circle class="text-tertiary" cx="18" cy="18" fill="none" r="14" stroke="currentColor" stroke-dasharray="88" stroke-dashoffset="20" stroke-width="3"></circle>
+</svg>
+<span class="text-[10px] font-bold text-tertiary absolute">80%</span>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="mt-4 pt-3.5 flex flex-wrap items-center justify-between gap-2">
+<div class="flex items-center gap-2 flex-wrap">
+<button class="px-3 py-1.5 rounded-lg bg-tertiary text-on-tertiary font-semibold text-xs flex items-center gap-1.5 hover:opacity-90 transition-all shadow-[0_0_15px_rgba(200,160,240,0.3)]">
+<span class="material-symbols-outlined text-sm">psychology_alt</span>
+<span>ส่งต่อห้องแนะแนว / นัดพบจิตแพทย์</span>
+</button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-highest text-on-surface hover:bg-surface-container-high transition-all text-xs font-medium flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-primary">school</span>
+<span>แจ้งครูจัดคลินิกเสริมฟิสิกส์</span>
+</button>
+</div>
+<button class="text-xs text-on-surface-variant hover:text-on-surface flex items-center gap-1">
+<span>บันทึกผลการสังเกต</span>
+<span class="material-symbols-outlined text-sm">edit_note</span>
+</button>
+</div>
+</article>
+<!-- CARD 3: CRITICAL - ด.ญ. วราภรณ์ จันทร์สว่าง (Dropout Risk จากเศรษฐกิจฉับพลัน) -->
+<article class="relative bg-surface-container/70 backdrop-blur-xl rounded-2xl p-5 sm:p-6 transition-all duration-300 hover:bg-surface-container/85 border border-error/30 shadow-[0_0_25px_rgba(255,107,107,0.1)]">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="relative">
+<img class="w-12 h-12 rounded-xl object-cover ring-2 ring-error/50 shadow-md" data-alt="Portrait photo of a 13-year-old Thai junior high school girl with shoulder-length tied hair, humble setting, cinematic moody dark blue illumination" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBINLK_kEkpDsJP8RhqQUa6fGbpK_8w9gvESGYMoR59eVBUMz24TipwCcsfobb2MyQMcde8j-XudobdFzA35zuJiFt0K6H_0EQaRZmeYF8Ma-A8diaS9q0Dsx8TCQXnRMI1qnxqVxGIs0LWJKbVbL30_9iXUNhM-BRzDwtEXQLBy0ZEz7fCfdEc0070rPzpp0MyCEG5BEaNR2SMwSrUElbgm-wIFHbC7nJkOwnhqjg"/>
+<span class="absolute -bottom-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-error text-[10px] text-white font-bold">!</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2 flex-wrap">
+<h3 class="text-base font-semibold text-on-surface">ด.ญ. วราภรณ์ จันทร์สว่าง</h3>
+<span class="text-xs font-mono px-2 py-0.5 rounded bg-surface-container-highest text-primary font-medium">ม.1/1</span>
+<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-error/20 text-error flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">savings</span>
+                    วิกฤติเสี่ยงหลุดจากระบบ (CCT Critical)
+                  </span>
+</div>
+<p class="text-xs text-on-surface-variant mt-0.5">รหัสนักเรียน: 51044 • ที่ปรึกษา: ครูกุลนภา เพียรพานิช</p>
+</div>
+</div>
+<div class="flex items-center gap-1.5 text-xs text-error font-medium font-mono whitespace-nowrap bg-error-container/30 px-2.5 py-1 rounded-lg">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>3 ชั่วโมงที่แล้ว</span>
+</div>
+</div>
+<div class="mt-4 p-3.5 rounded-xl bg-surface-container-high/60 backdrop-blur-md">
+<div class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-error text-lg mt-0.5">currency_exchange</span>
+<div class="text-xs leading-relaxed text-on-surface">
+<strong class="text-error font-semibold">สัญญาณความเสี่ยงหลุดจากระบบการศึกษาเนื่องจากวิกฤตเศรษฐกิจฉับพลัน:</strong> 
+                หัวหน้าครอบครัวประสบอุบัติเหตุทำให้ขาดรายได้หลัก นักเรียนไม่มีค่าเดินทางมาโรงเรียนและเริ่มค้างค่าอาหารกลางวัน เสี่ยงหยุดเรียนถาวรเพื่อออกไปช่วยงานหารายได้
+              </div>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-3.5">
+<div class="bg-surface-container-lowest/60 p-3 rounded-xl flex items-center justify-between">
+<div>
+<span class="text-[11px] text-on-surface-variant block">สถานะความยากจน CCT</span>
+<span class="text-xs font-semibold text-primary">กลุ่มยากจนพิเศษระดับรุนแรง</span>
+</div>
+<span class="px-2 py-0.5 rounded text-[10px] font-bold bg-primary-container text-on-primary-container">PMT &lt; 0.15</span>
+</div>
+<div class="bg-surface-container-lowest/60 p-3 rounded-xl flex items-center justify-between">
+<div>
+<span class="text-[11px] text-on-surface-variant block">การสนับสนุนเบื้องต้น</span>
+<span class="text-xs font-semibold text-amber-300">รอการพิจารณากองทุนฉุกเฉิน</span>
+</div>
+<span class="material-symbols-outlined text-amber-300">hourglass_top</span>
+</div>
+</div>
+<div class="mt-4 pt-3.5 flex flex-wrap items-center justify-between gap-2">
+<div class="flex items-center gap-2 flex-wrap">
+<button class="px-3.5 py-1.5 rounded-lg bg-primary text-on-primary font-semibold text-xs flex items-center gap-1.5 hover:bg-primary-fixed-dim transition-all shadow-[0_0_15px_rgba(125,211,252,0.3)]">
+<span class="material-symbols-outlined text-sm">volunteer_activism</span>
+<span>อนุมัติทุนฉุกเฉินเซฟตี้เน็ต (฿3,000)</span>
+</button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-highest text-on-surface hover:bg-surface-container-high transition-all text-xs font-medium flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-secondary">share</span>
+<span>ส่งเรื่อง กสศ. คัดกรองต่อเนื่อง</span>
+</button>
+</div>
+<span class="text-[11px] text-on-surface-variant">เคสถูกตรวจจับโดยระบบ Predictive Analytics</span>
+</div>
+</article>
+<!-- CARD 4: ATTENDANCE / BEHAVIOR - ด.ช. กิตติพงษ์ แก้ววิเชียร -->
+<article class="relative bg-surface-container/70 backdrop-blur-xl rounded-2xl p-5 sm:p-6 transition-all duration-300 hover:bg-surface-container/85 border border-primary/20 shadow-[0_0_15px_rgba(125,211,252,0.05)]">
+<div class="flex items-start justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="relative">
+<img class="w-12 h-12 rounded-xl object-cover ring-2 ring-primary/40 shadow-md" data-alt="Profile photo of a 16-year-old Thai high school boy with short athletic haircut, looking slightly sideways in an evening campus library environment with blue tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCtVgg5nAzYQTV8197lnJHIMpAFiflKdJA-u1vce5i-b11SWktaaYoBYM5duMCHrgZm6Fqtg-_0nNGzseIqc31owKloMvoo8AU6wG6sOjQEvf5-Wy4kaHDpNzk1e_d9ls0orEkZNOB8BI6TiJ1TInBFP8HBAj4cyP48Rr2jjbzs_RZlpTB0NqLvKtSPF3V2-mWhBGbMWRENHhIwBUk_WuaV2FE0xvIcFUUoFfW9jk"/>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2 flex-wrap">
+<h3 class="text-base font-semibold text-on-surface">ด.ช. กิตติพงษ์ แก้ววิเชียร</h3>
+<span class="text-xs font-mono px-2 py-0.5 rounded bg-surface-container-highest text-primary font-medium">ม.4/2</span>
+<span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-secondary-container text-on-secondary-container flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">history_toggle_off</span>
+                    พฤติกรรมการมาสายสะสม
+                  </span>
+</div>
+<p class="text-xs text-on-surface-variant mt-0.5">รหัสนักเรียน: 45672 • แผนกศิลป์-ภาษา</p>
+</div>
+</div>
+<div class="flex items-center gap-1.5 text-xs text-on-surface-variant font-mono whitespace-nowrap bg-surface-container-high px-2.5 py-1 rounded-lg">
+<span class="material-symbols-outlined text-sm">history</span>
+<span>เมื่อวานนี้ 16:30 น.</span>
+</div>
+</div>
+<div class="mt-3.5 text-xs text-on-surface-variant leading-relaxed">
+            สแกนเข้าแถวสายสะสมครบ <span class="text-amber-400 font-semibold font-mono">8 ครั้งใน 1 เดือน</span> (เกินเกณฑ์เฝ้าระวัง &gt; 5 ครั้ง) โดยครูผู้สอนคาบเช้าระบุว่านักเรียนเริ่มมีพฤติกรรมแยกตัว ไม่เข้าร่วมกิจกรรมกลุ่ม และนั่งหลับในชั่วโมงแรก
+          </div>
+<div class="mt-4 pt-3 flex flex-wrap items-center justify-between gap-2">
+<div class="flex items-center gap-2 flex-wrap">
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-highest text-on-surface hover:bg-surface-container-high transition-all text-xs font-medium flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-tertiary">groups</span>
+<span>นัดสนทนากลุ่มเพื่อนแกนนำ YC (Youth Counselor)</span>
+</button>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-highest text-on-surface hover:bg-surface-container-high transition-all text-xs font-medium flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-primary">chat_bubble_outline</span>
+<span>บันทึกการพูดคุยรายบุคคล</span>
+</button>
+</div>
+<span class="text-[11px] text-on-surface-variant font-mono">สถานะ: รอการนัดหมาย</span>
+</div>
+</article>
+</div>
+<!-- RIGHT: Incident Response Quick Dock & SOS Hotline (4 Cols) -->
+<div class="lg:col-span-4 flex flex-col gap-5">
+<!-- QUICK INCIDENT LOG PANEL (FROSTED GLASS) -->
+<div class="bg-surface-container-high/60 backdrop-blur-2xl rounded-2xl p-5 border border-primary/20 shadow-[0_0_30px_rgba(125,211,252,0.08)]">
+<div class="flex items-center justify-between pb-3">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-primary-container text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-base">emergency_share</span>
+</div>
+<div>
+<h2 class="text-sm font-bold text-on-surface leading-snug">บันทึกเหตุการณ์ฉุกเฉิน</h2>
+<span class="text-[10px] text-on-surface-variant uppercase tracking-wider font-mono">Quick Incident Log</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded text-[10px] font-mono bg-error-container text-error font-semibold">Priority Form</span>
+</div>
+<p class="text-xs text-on-surface-variant mb-4 leading-relaxed">
+            สำหรับครูผู้สอน/บุคลากรที่พบเหตุนักเรียนตกอยู่ในภาวะวิกฤต ส่งสัญญาณด่วนเข้าศูนย์ควบคุมความปลอดภัยทันที
+          </p>
+<form class="flex flex-col gap-3" onsubmit="event.preventDefault();">
+<!-- Student Search Field -->
+<div>
+<label class="text-[11px] font-semibold text-on-surface-variant mb-1 block">ค้นหาข้อมูลนักเรียน</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-on-surface-variant text-base">badge</span>
+<input class="w-full bg-surface-container-lowest/80 text-xs text-on-surface placeholder:text-on-surface-variant/50 rounded-xl pl-9 pr-3 py-2.5 focus:outline-none focus:ring-1 focus:ring-primary shadow-inner" placeholder="พิมพ์ชื่อ-สกุล หรือ รหัสนักเรียน..." type="text"/>
+</div>
+</div>
+<!-- Incident Category -->
+<div>
+<label class="text-[11px] font-semibold text-on-surface-variant mb-1 block">ประเภทเหตุการณ์ที่พบ</label>
+<select class="w-full bg-surface-container-lowest/80 text-xs text-on-surface rounded-xl px-3 py-2.5 focus:outline-none focus:ring-1 focus:ring-primary appearance-none cursor-pointer">
+<option value="attendance">การมาเรียน (ขาดเรียนผิดปกติ / เสี่ยงหลุด)</option>
+<option value="mental">สุขภาพจิต (เครียดรุนแรง / ซึมเศร้า / ทำร้ายตัวเอง)</option>
+<option value="violence">ความรุนแรงในโรงเรียน / กลั่นแกล้ง (Bullying)</option>
+<option value="family">วิกฤตเศรษฐกิจ / ความรุนแรงในครอบครัว</option>
+<option value="substance">พฤติกรรมเสี่ยงอื่น ๆ / สารเสพติด</option>
+</select>
+</div>
+<!-- Urgency Level Selection -->
+<div>
+<label class="text-[11px] font-semibold text-on-surface-variant mb-1 block">ระดับความเร่งด่วนในการตอบสนอง</label>
+<div class="grid grid-cols-3 gap-1.5">
+<label class="cursor-pointer">
+<input checked="" class="peer sr-only" name="urgency" type="radio" value="crisis"/>
+<div class="text-center p-2 rounded-lg bg-surface-container-lowest peer-checked:bg-error-container peer-checked:text-error text-on-surface-variant text-[11px] font-semibold transition-all">
+                    🚨 วิกฤตทันที
+                  </div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="urgency" type="radio" value="warning"/>
+<div class="text-center p-2 rounded-lg bg-surface-container-lowest peer-checked:bg-amber-400/20 peer-checked:text-amber-300 text-on-surface-variant text-[11px] font-semibold transition-all">
+                    ⚠️ เฝ้าระวัง 24ชม.
+                  </div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="urgency" type="radio" value="routine"/>
+<div class="text-center p-2 rounded-lg bg-surface-container-lowest peer-checked:bg-primary-container peer-checked:text-primary text-on-surface-variant text-[11px] font-semibold transition-all">
+                    📋 บันทึกทั่วไป
+                  </div>
+</label>
+</div>
+</div>
+<!-- Notes Field -->
+<div>
+<label class="text-[11px] font-semibold text-on-surface-variant mb-1 block">รายละเอียดพฤติกรรมหรือข้อเท็จจริงเบื้องต้น</label>
+<textarea class="w-full bg-surface-container-lowest/80 text-xs text-on-surface placeholder:text-on-surface-variant/50 rounded-xl p-3 focus:outline-none focus:ring-1 focus:ring-primary shadow-inner resize-none" placeholder="ระบุสิ่งที่สังเกตเห็น สถานที่ บุคคลที่เกี่ยวข้อง หรือข้อกังวลเร่งด่วน..." rows="3"></textarea>
+</div>
+<!-- Submit Button -->
+<button class="w-full mt-1 py-3 px-4 rounded-xl bg-primary text-on-primary font-bold text-xs flex items-center justify-center gap-2 hover:bg-primary-fixed-dim transition-all shadow-[0_0_20px_rgba(125,211,252,0.35)]" type="submit">
+<span class="material-symbols-outlined text-sm">send</span>
+<span>ส่งต่อคณะกรรมการคุ้มครองเด็กในโรงเรียน</span>
+</button>
+</form>
+</div>
+<!-- EXTERNAL CRISIS HOTLINES & PROTOCOL WIDGET -->
+<div class="bg-surface-container/70 backdrop-blur-xl rounded-2xl p-5 border border-outline-variant/30 flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<span class="text-xs font-bold text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-base">phone_in_talk</span>
+              เครือข่ายส่งต่อฉุกเฉินระดับชาติ
+            </span>
+<span class="text-[10px] text-tertiary font-mono">24/7 STANDBY</span>
+</div>
+<!-- Hotlines Stack -->
+<div class="flex flex-col gap-2 pt-1">
+<a class="flex items-center justify-between p-2.5 rounded-xl bg-surface-container-high/60 hover:bg-surface-container-highest transition-all group" href="tel:1323">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-tertiary-container/60 text-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined text-base">mood_bad</span>
+</div>
+<div>
+<div class="text-xs font-bold text-on-surface group-hover:text-primary transition-colors">สายด่วนสุขภาพจิต (Mental Health)</div>
+<div class="text-[10px] text-on-surface-variant">กรมสุขภาพจิต รับคำปรึกษาภาวะซึมเศร้า</div>
+</div>
+</div>
+<span class="text-sm font-bold text-primary font-mono bg-surface-container-lowest px-2 py-1 rounded-lg">1323</span>
+</a>
+<a class="flex items-center justify-between p-2.5 rounded-xl bg-surface-container-high/60 hover:bg-surface-container-highest transition-all group" href="tel:1300">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-error-container/60 text-error flex items-center justify-center">
+<span class="material-symbols-outlined text-base">family_restroom</span>
+</div>
+<div>
+<div class="text-xs font-bold text-on-surface group-hover:text-error transition-colors">ศูนย์ช่วยเหลือสังคม พม.</div>
+<div class="text-[10px] text-on-surface-variant">คุ้มครองสวัสดิภาพเด็กและความรุนแรง</div>
+</div>
+</div>
+<span class="text-sm font-bold text-error font-mono bg-surface-container-lowest px-2 py-1 rounded-lg">1300</span>
+</a>
+<a class="flex items-center justify-between p-2.5 rounded-xl bg-surface-container-high/60 hover:bg-surface-container-highest transition-all group" href="tel:191">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-lg bg-secondary-container/60 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-base">local_police</span>
+</div>
+<div>
+<div class="text-xs font-bold text-on-surface group-hover:text-secondary transition-colors">ตำรวจชุมชนและสายตรวจท้องที่</div>
+<div class="text-[10px] text-on-surface-variant">ระงับเหตุความรุนแรง อุบัติเหตุรุนแรง</div>
+</div>
+</div>
+<span class="text-sm font-bold text-secondary font-mono bg-surface-container-lowest px-2 py-1 rounded-lg">191</span>
+</a>
+</div>
+<div class="pt-2 border-t border-outline-variant/30 text-[11px] text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm text-primary">verified_user</span>
+<span>บันทึกและคุ้มครองข้อมูลตาม พ.ร.บ. คุ้มครองเด็ก พ.ศ. 2546</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

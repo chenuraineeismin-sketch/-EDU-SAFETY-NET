@@ -1,0 +1,6 @@
+{
+  "name": "EduCare Safety Net",
+  "description": "ระบบดูแลช่วยเหลือนักเรียนและเฝ้าระวังสัญญาณเตือนภัยล่วงหน้า (Student Early Warning & Safety Net Dashboard)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
